@@ -3,10 +3,10 @@
 pipeline {
     agent any
 
-    tools {
-        jdk 'JDK17'
-        maven 'Maven3'
-    }
+   tools {
+    jdk 'jdk17'
+    maven 'maven3'
+}
 
     environment {
         DOCKERHUB_REPO = 'shravya006/ia-2'
