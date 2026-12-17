@@ -1,4 +1,5 @@
 
+
 pipeline {
     agent any
 
@@ -8,7 +9,7 @@ pipeline {
     }
 
     environment {
-        DOCKERHUB_REPO = 'YOUR_DOCKERHUB_USERNAME/ia-2'
+        DOCKERHUB_REPO = 'shravya006/ia-2'
     }
 
     stages {
